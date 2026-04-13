@@ -1,0 +1,2 @@
+# Koguttrojanski
+Zaliczenie prezentacji
